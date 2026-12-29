@@ -2,7 +2,9 @@
 
 **English** · [繁體中文](README.zh-TW.md)
 
-Makes Discord's audio **output** follow the Windows default playback device, even in the middle of a call. Switch from speakers to headphones the way you always do, and Discord moves with it. No hotkey, no rejoining the channel, no Discord settings.
+Makes Discord's audio **output** follow the Windows default playback device, even in the middle of a call. Switch from speakers to headphones the way you always do, and Discord moves with it. No hotkey, no rejoining the channel, no digging through Discord settings each time.
+
+![Illustration: choosing Speakers in Windows moves the Discord call to the speakers](docs/images/demo.gif)
 
 > Unofficial. Not affiliated with or endorsed by Discord Inc.
 
@@ -29,14 +31,25 @@ Makes Discord's audio **output** follow the Windows default playback device, eve
 
 The tray menu and log are in Traditional Chinese for now.
 
-## Build and install
+## Install
+
+1. Download `DiscordAudioFollow-v1.1.zip` from [Releases](../../releases) and extract it.
+2. Open PowerShell in the extracted folder and run:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File install.ps1 -Start
+```
+
+The program is installed to `%LOCALAPPDATA%\Programs\DiscordAudioFollow`. To start it with Windows, right-click the tray icon and tick 「開機時自動啟動」 (Start with Windows).
+
+## Build from source
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File build.ps1
 powershell -ExecutionPolicy Bypass -File install.ps1 -Start
 ```
 
-The build uses the C# compiler included with Windows; no SDK is needed. The program is installed to `%LOCALAPPDATA%\Programs\DiscordAudioFollow`. To start it with Windows, right-click the tray icon and tick 「開機時自動啟動」 (Start with Windows).
+The build uses the C# compiler included with Windows; no SDK is needed.
 
 ## Uninstall
 

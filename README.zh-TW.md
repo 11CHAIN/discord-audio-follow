@@ -4,6 +4,8 @@
 
 > 非官方工具，與 Discord Inc. 沒有任何關係。
 
+![示意動畫：在 Windows 選擇喇叭後，Discord 通話也跟著改由喇叭播放](docs/images/demo.gif)
+
 讓 Discord 的**聲音輸出**永遠跟隨 Windows 目前的預設播放裝置（例如「喇叭 (Realtek(R) Audio)」↔「耳機 (Realtek(R) Audio)」）。
 這是常駐系統匣的小工具，執行時不需要系統管理員權限，也不需要安裝 .NET SDK（使用 Windows 內建的 .NET Framework 4.8）。
 
@@ -25,7 +27,9 @@
 
 ## 安裝
 
-需要 Windows 11（或 build 21390 以上）。先建置：
+需要 Windows 11（或 build 21390 以上）。到 [Releases](../../releases) 下載 `DiscordAudioFollow-v1.1.zip`，解壓縮後在該資料夾執行下方的安裝指令。執行檔沒有數位簽章，Windows 可能會跳出警告。
+
+想自己編譯的話，先執行：
 ```
 powershell -ExecutionPolicy Bypass -File build.ps1
 ```
