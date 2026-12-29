@@ -40,6 +40,7 @@ powershell -ExecutionPolicy Bypass -File install.ps1 -Start
 ```
 這個指令會把程式複製到 `%LOCALAPPDATA%\Programs\DiscordAudioFollow`，並建立開始功能表捷徑。它不會修改開機啟動設定，也不需要系統管理員權限。
 如果只想試用，也可以直接執行 `dist\DiscordAudioFollow.exe`。不過如果所在資料夾允許其他帳號寫入（例如直接建在 `C:\` 底下的資料夾），「開機時自動啟動」會被拒絕。
+- 「開機時自動啟動」尚未經過實際重開機測試。如果沒有自動啟動，請從開始功能表手動開啟。
 
 ## 使用方式
 

@@ -66,6 +66,7 @@ Add `-DeleteLogs` to remove the logs too.
 - It relies on `IAudioPolicyConfigFactory`, an **undocumented** Windows interface that an update may change. The program tests it on itself at startup and disables all writes if anything looks wrong.
 - If it is force-closed, or Discord is not running when it exits, Discord stays on the last device. The original routing is restored on the next run, or you can press Reset in the Windows volume mixer.
 - Changing only the Windows *default communications device* does not move Discord.
+- Start with Windows has not been tested across a real reboot yet. If it does not start, open it from the Start menu.
 - The executable is not code-signed, so Windows may show a warning.
 
 ## Tests
